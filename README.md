@@ -99,6 +99,22 @@ npm run preview
 
 Hosted on **Vercel**, with the API on **Render** and the database on **MongoDB Atlas**. Set `VITE_FLIGHT_BOOKING_APP` in the Vercel project settings to the API URL. The `vercel.json` rewrite lets direct links and page refreshes work with Vue Router.
 
+## My Contributions
+
+- Built the **flight search** page, with filters for origin and destination (airport code or city) and maximum price, plus a "no flights found" state
+- Built the **airport and flight pages** (browsing and details) and their admin management screens
+- Built the **Airports and Flights API** that powers them. See the [backend repo](https://github.com/Briestro/VandaraAir-backend) for details.
+
+## Planned Features
+
+These are specified in the project documentation but not built yet:
+
+- **Wanderlist:** save favorite destinations to a personal wish list
+- **Wander Deals and Popular Routes:** admin-managed promotions and top destinations on the home page
+- **Vandara Rewards:** a points-based loyalty system earned from confirmed bookings
+- **Advanced flight search:** filter by travel dates, number of passengers, and cabin class
+- **Info pages:** About, Support, and a destinations list in the navigation
+
 ## Team
 
 Built as a four-person bootcamp group project.
